@@ -17,6 +17,7 @@ export default class TodosController {
         todo.priority = ctx.request.input('priority')
         await todo.save()
         return {
+            "id" : todo.id,
             "status" : 200,
             "message": "ok"
         }

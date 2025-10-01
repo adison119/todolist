@@ -1,5 +1,5 @@
-export type TodoStatus = 'todo' | 'in_progress' | 'done';
-export type TodoPriority = 'low' | 'medium' | 'high' | null;
+export type TodoStatus = 'todo' | 'done';
+export type TodoPriority = 'ไม่มีกำหนด' | 'ไม่รีบ' | 'ด่วน' | null;
 
 export interface Todo {
   id: string;                          // <- เปลี่ยนเป็น string
